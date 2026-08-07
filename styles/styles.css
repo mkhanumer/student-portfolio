@@ -56,4 +56,120 @@ footer {
     header h1 {
         text-align: center;
     }
+} 
+/* ============================================
+   HIGHLIGHTS PAGE STYLES
+   ============================================ */
+
+.highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.highlight-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.highlight-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(135deg, #f39c12, #e74c3c);
+}
+
+.highlight-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.highlight-icon {
+    font-size: 3.5rem;
+    margin-bottom: 0.8rem;
+}
+
+.highlight-card h3 {
+    font-size: 1.3rem;
+    color: #2c3e50;
+    margin-bottom: 0.8rem;
+}
+
+.highlight-card p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 0.8rem;
+}
+
+.highlight-date {
+    display: inline-block;
+    background: #e74c3c;
+    color: white;
+    padding: 0.2rem 1rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+/* ============================================
+   RESPONSIVE MEDIA QUERIES
+   ============================================ */
+
+@media (max-width: 992px) {
+    .clubs-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    
+    .highlights-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .clubs-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .club-card {
+        padding: 1.5rem;
+    }
+    
+    .club-card h3 {
+        font-size: 1.4rem;
+    }
+    
+    .highlights-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .highlight-card {
+        padding: 1.5rem;
+    }
+    
+    .highlight-icon {
+        font-size: 2.8rem;
+    }
+    
+    .highlight-card h3 {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .club-card h3 {
+        font-size: 1.2rem;
+    }
+    
+    .highlight-icon {
+        font-size: 2.5rem;
+    }
 }
