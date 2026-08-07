@@ -55,6 +55,12 @@ nav ul li a.active {
     background-color: #e74c3c;
 }
 
+}
+
+nav ul li a.active {
+    background-color: #e74c3c;
+}
+
 /* ----- MAIN CONTENT ---- */
 main {
     max-width: 1200px;
@@ -368,6 +374,130 @@ main {
 
 .quick-guide h2 {
     text-align: center;
+    text-align: center;
+    padding: 0.8rem 1.2rem;
+    border-radius: 8px;
+    min-width: 70px;
+    margin-right: 1.5rem;
+    flex-shrink: 0;
+}
+
+.event-date .month {
+    display: block;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.event-date .day {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.event-details {
+    flex: 1;
+}
+
+.event-details h3 {
+    color: #2c3e50;
+    font-size: 1.3rem;
+}
+
+.event-meta {
+    color: #7f8c8d;
+    font-size: 0.9rem;
+    margin: 0.3rem 0;
+}
+
+.event-details p {
+    color: #555;
+    margin: 0.5rem 0;
+}
+
+.event-tag {
+    display: inline-block;
+    background: #3498db;
+    color: white;
+    padding: 0.2rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+/* --- JOIN PAGE ---- */
+.join-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.step {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.step:hover {
+    transform: translateX(5px);
+}
+
+.step-number {
+    background: linear-gradient(135deg, #3498db, #2ecc71);
+    color: white;
+    font-size: 1.8rem;
+    font-weight: bold;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.step-content {
+    flex: 1;
+}
+
+.step-content h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.3rem;
+    color: #2c3e50;
+}
+
+.step-content p {
+    color: #555;
+    line-height: 1.8;
+}
+
+.step-content a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.step-content a:hover {
+    text-decoration: underline;
+}
+
+/* ---- QUICK GUIDE TABLE (JOIN PAGE) --- */
+.quick-guide {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin: 2rem 0;
+}
+
+.quick-guide h2 {
+    text-align: center;
     margin-bottom: 1.5rem;
     color: #2c3e50;
 }
@@ -442,6 +572,17 @@ main {
     color: #555;
     line-height: 1.8;
     margin-bottom: 0.8rem;
+}
+
+.highlight-date {
+    display: inline-block;
+    background: #e74c3c;
+    color: white;
+    padding: 0.2rem 1rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
 }
 
 .highlight-date {
@@ -621,4 +762,5 @@ footer p:first-child {
     .event-details h3 {
         font-size: 1.1rem;
     }
+}
 }
